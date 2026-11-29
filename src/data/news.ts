@@ -6,6 +6,11 @@ export interface NewsItemType {
 
 export const newsData: NewsItemType[] = [
     {
+        date: "2026.11.29" ,
+        text: "一部楽曲のクリエイター名の修正を行いました。",
+        slug: "2026-11-29-creator-fix"
+    },
+    {
         date: "2026.11.22" ,
         text: "一部楽曲のカラオケ配信状況を更新しました。",
         slug: "2026-11-22-karaoke-update"
