@@ -81,6 +81,13 @@ const sortOptions = defaultSortOptions;
         }
     }
 
+    const getFavoriteSongs = () => {
+        const favoriteSongs = localStorage.getItem("favoriteSongs");
+        return favoriteSongs ? JSON.parse(favoriteSongs) : [];
+    };
+
+    const favoriteSongs = getFavoriteSongs();
+
     document.addEventListener('DOMContentLoaded', () => {
         const songs: Song[] = window.__ALL_SONGS__ || [];
         const searchParams = new URLSearchParams(window.location.search);
@@ -111,12 +118,13 @@ const sortOptions = defaultSortOptions;
         const mv = searchParams.get('mv') || '';
         const joysound = searchParams.get('joysound') || '';
         const dam = searchParams.get('dam') || '';
+        const favorite = searchParams.get('favorite') || '';
         const query = searchParams.get('keyword') || '';
 
         const isSetlistSortable =
-            selectedLives.length === 1 && !startDate && !endDate && !cd && !creator && !tieup && !call && !mv && !joysound && !dam && !query;
+            selectedLives.length === 1 && !startDate && !endDate && !cd && !creator && !tieup && !call && !mv && !joysound && !dam && !favorite && !query;
         const isCdSortable =
-            selectedLives.length === 0 && !startDate && !endDate && !!cd && cd !== 'none' && !creator && !tieup && !call && !mv && !joysound && !dam && !query;
+            selectedLives.length === 0 && !startDate && !endDate && !!cd && cd !== 'none' && !creator && !tieup && !call && !mv && !joysound && !dam && !favorite && !query;
 
         const rawSort = searchParams.get('sort');
         const sortOrder = (rawSort && (rawSort !== 'setlist' || isSetlistSortable))
@@ -157,6 +165,8 @@ const sortOptions = defaultSortOptions;
             if (joysound === "false" && song.karaoke.joysound) return false;
             if (dam === "true" && !song.karaoke.dam) return false;
             if (dam === "false" && song.karaoke.dam) return false;
+            if (favorite === "true" && !favoriteSongs.includes(song.id)) return false;
+            if (favorite === "false" && favoriteSongs.includes(song.id)) return false;
             if (query && !song.title?.includes(query) && !song.title_kana?.includes(query)) return false;
 
             return true;

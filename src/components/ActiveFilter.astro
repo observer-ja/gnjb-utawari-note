@@ -61,6 +61,7 @@ import UnderlineText from "./UnderlineText.astro";
         mv: 'MV：',
         joysound: 'JOYSOUND：',
         dam: 'DAM：',
+        favorite: 'お気に入り楽曲：',
         live: 'ライブ：',
         cd: 'CD：',
         creator: 'クリエイター：'
@@ -111,7 +112,7 @@ import UnderlineText from "./UnderlineText.astro";
                 return;
             }
 
-            /* チップ（ライブ・タイアップ・MV・コール） */
+            /* チップ（ライブ・タイアップ・MV・コール・お気に入り） */
             if (input instanceof HTMLInputElement && input.checked) {
                 if (input.name === 'live') {
                     if (processedLives.has(input.value)) return;
