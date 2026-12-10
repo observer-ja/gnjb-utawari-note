@@ -6,6 +6,16 @@ export interface NewsItemType {
 
 export const newsData: NewsItemType[] = [
     {
+        date: "2026.12.10" ,
+        text: "「爛爛LOVE」のコール情報を更新しました。",
+        slug: "2026-12-10-call-update"
+    },
+    {
+        date: "2026.12.10" ,
+        text: "楽曲のお気に入り登録機能を実装いたしました。",
+        slug: "2026-12-10-site-update"
+    },
+    {
         date: "2026.11.29" ,
         text: "一部楽曲のクリエイター名の修正を行いました。",
         slug: "2026-11-29-creator-fix"
