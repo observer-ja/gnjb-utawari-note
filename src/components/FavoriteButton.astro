@@ -4,17 +4,24 @@ import ActiveIcon from '/icon-favorite-active.svg?raw';
 
 
 interface Props {
-    isActive: boolean;
     songId: string;
 }
 
-const { isActive , songId } = Astro.props;
+const ICON = {
+    default: DefaultIcon,
+    active: ActiveIcon,
+}
+
+const { songId } = Astro.props;
 
 ---
 
-<button class="favorite-button" aria-label="お気に入り" type="button">
-    <span class="favorite-button-icon">
-        <Fragment set:html={isActive ? ActiveIcon : DefaultIcon} />
+<button class="favorite-button" aria-label="お気に入り" data-song-id={songId} type="button">
+    <span class="favorite-button-icon icon-default">
+        <Fragment set:html={ICON.default} />
+    </span>
+    <span class="favorite-button-icon icon-active">
+        <Fragment set:html={ICON.active} />
     </span>
 </button>
 
@@ -30,7 +37,7 @@ const { isActive , songId } = Astro.props;
     }
 
     .favorite-button-icon {
-        display: inline-flex;
+        display: block;
         align-items: center;
         justify-content: center;
         width: 24px;
@@ -43,4 +50,58 @@ const { isActive , songId } = Astro.props;
         fill: currentColor;
         stroke: currentColor;
     }
+
+    .favorite-button .icon-active {
+        display: none;
+    }
+
+    .favorite-button.is-active .icon-default {
+        display: none;
+    }
+
+    .favorite-button.is-active .icon-active {
+        display: block;
+    }
 </style>
+
+<script>
+    const KEY = 'favoriteSongs';
+    const favoriteBtns = document.querySelectorAll('.favorite-button');
+
+    const getFavoriteSongs = () => {
+        const favoriteSongs = localStorage.getItem(KEY);
+        return favoriteSongs ? JSON.parse(favoriteSongs) : [];
+    };
+
+    const favoriteSongs = getFavoriteSongs();
+
+    favoriteBtns.forEach((btn) => {
+        const songId = btn.getAttribute('data-song-id');
+        if (songId && favoriteSongs.includes(songId)) {
+            btn.classList.add('is-active');
+        }
+    });
+
+    favoriteBtns.forEach((btn) => {
+        btn.addEventListener('click', (e) => {
+            btn.classList.toggle('is-active');
+
+            const songId = btn.getAttribute('data-song-id');
+            if (!songId) return;
+
+            if (btn.classList.contains('is-active')) {
+                if (!favoriteSongs.includes(songId)) {
+                    favoriteSongs.push(songId);
+                }
+            } else {
+                if (favoriteSongs.includes(songId)) {
+                    const index = favoriteSongs.indexOf(songId);
+                    favoriteSongs.splice(index, 1);
+                }
+            }
+
+            localStorage.setItem(KEY, JSON.stringify(favoriteSongs));
+        });
+    })
+
+</script>
