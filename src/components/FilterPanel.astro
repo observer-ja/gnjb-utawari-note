@@ -12,9 +12,6 @@ interface FilterState {
     endDate: string;
     cd: string;
     creator: string;
-    tieup: string;
-    call: string;
-    mv: string;
     query: string;
     sortOrder: string;
     expanded?: boolean;
@@ -34,7 +31,7 @@ const { filters = {
     call: '',
     mv: '',
     query: '',
-    sortOrder: ' ',
+    sortOrder: '',
     expanded: false,
 } } = Astro.props;
 
@@ -125,8 +122,7 @@ const creatorOptions = uniqueCreators.map(creator => ({
                             <FilterChip 
                                 label={live.label} 
                                 name="live" 
-                                value={live.value}
-                                checked={filters.selectedLives.includes(live.value)} 
+                                value={live.value} 
                             />
                         ))}
                         <ExpandToggleChip expandText='すべてのライブを見る'/>
@@ -172,22 +168,22 @@ const creatorOptions = uniqueCreators.map(creator => ({
                 <div class="filter-group">
                     <p class="filter-group__label text-body">タイアップ</p>
                     <div class="filter-group__content">
-                        <FilterChip label="あり" name="tieup" value="true" type='radio' checked={filters.tieup === 'true'} />
-                        <FilterChip label="なし" name="tieup" value="false" type='radio' checked={filters.tieup === 'false'}/>
+                        <FilterChip label="あり" name="tieup" value="true" type='radio' />
+                        <FilterChip label="なし" name="tieup" value="false" type='radio'/>
                     </div>
                 </div>
                 <div class="filter-group">
                     <p class="filter-group__label text-body">コール</p>
                     <div class="filter-group__content">
-                        <FilterChip label="あり" name="call" value="true" type='radio' checked={filters.call === 'true'}/>
-                        <FilterChip label="なし" name="call" value="false" type='radio' checked={filters.call === 'false'}/>
+                        <FilterChip label="あり" name="call" value="true" type='radio' />
+                        <FilterChip label="なし" name="call" value="false" type='radio'/>
                     </div>
                 </div>
                 <div class="filter-group">
                     <p class="filter-group__label text-body">MV</p>
                     <div class="filter-group__content">
-                        <FilterChip label="あり" name="mv" value="true" type='radio' checked={filters.mv === 'true'}/>
-                        <FilterChip label="なし" name="mv" value="false" type='radio' checked={filters.mv === 'false'}/>
+                        <FilterChip label="あり" name="mv" value="true" type='radio' />
+                        <FilterChip label="なし" name="mv" value="false" type='radio'/>
                     </div>
                 </div>
             </div>
@@ -195,15 +191,24 @@ const creatorOptions = uniqueCreators.map(creator => ({
                 <div class="filter-group">
                     <p class="filter-group__label text-body">JOYSOUND</p>
                     <div class="filter-group__content">
-                        <FilterChip label="配信済" name="joysound" value="true" type='radio' checked={filters.tieup === 'true'} />
-                        <FilterChip label="未配信" name="joysound" value="false" type='radio' checked={filters.tieup === 'false'}/>
+                        <FilterChip label="配信済" name="joysound" value="true" type='radio' />
+                        <FilterChip label="未配信" name="joysound" value="false" type='radio' />
                     </div>
                 </div>
                 <div class="filter-group">
                     <p class="filter-group__label text-body">DAM</p>
                     <div class="filter-group__content">
-                        <FilterChip label="配信済" name="dam" value="true" type='radio' checked={filters.call === 'true'}/>
-                        <FilterChip label="未配信" name="dam" value="false" type='radio' checked={filters.call === 'false'}/>
+                        <FilterChip label="配信済" name="dam" value="true" type='radio' />
+                        <FilterChip label="未配信" name="dam" value="false" type='radio' />
+                    </div>
+                </div>
+            </div>
+            <div class="filter-row">
+                <div class="filter-group">
+                    <p class="filter-group__label text-body">お気に入り楽曲</p>
+                    <div class="filter-group__content">
+                        <FilterChip label="登録済" name="favorite" value="true" type='radio' />
+                        <FilterChip label="未登録" name="favorite" value="false" type='radio' />
                     </div>
                 </div>
             </div>
@@ -360,7 +365,7 @@ const creatorOptions = uniqueCreators.map(creator => ({
 </style>
 
 <script>
-    ['tieup', 'mv', 'call', 'joysound', 'dam'].forEach((name) => {
+    ['tieup', 'mv', 'call', 'joysound', 'dam', 'favorite'].forEach((name) => {
         const chips = document.querySelectorAll(`input[name="${name}"]`);
         
         chips.forEach((chip) => {

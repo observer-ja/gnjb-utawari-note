@@ -27,7 +27,7 @@ export interface SongLyrics {
 
 export const song088: SongLyrics = {
     id: "song088",
-    note: "",
+    note: "クラップをする箇所もある。詳しくは公式YouTubeのコール動画を参照。",
 
     lyrics_blocks: [
         {
@@ -46,7 +46,7 @@ export const song088: SongLyrics = {
                         },
                         {
                             members: ["all"],
-                            text: [{ lyrics: "（そう？）" }]
+                            text: [{ lyrics: "（そう？）", call: true }]
                         },
                         {
                             members: ["P"],
@@ -54,7 +54,7 @@ export const song088: SongLyrics = {
                         },
                         {
                             members: ["all"],
-                            text: [{ lyrics: "（そう！）" }]
+                            text: [{ lyrics: "（そう！）", call: true }]
                         },
                     ],
                 },
@@ -78,7 +78,7 @@ export const song088: SongLyrics = {
                         },
                         {
                             members: ["all"],
-                            text: [{ lyrics: "（そう？）" }]
+                            text: [{ lyrics: "（そう？）", call: true }]
                         },
                         {
                             members: ["Y"],
@@ -86,7 +86,7 @@ export const song088: SongLyrics = {
                         },
                         {
                             members: ["all"],
-                            text: [{ lyrics: "（そう！）" }]
+                            text: [{ lyrics: "（そう！）", call: true }]
                         },
                     ],
                 },
@@ -121,7 +121,7 @@ export const song088: SongLyrics = {
                         },
                         {
                             members: ["all"],
-                            text: [{ lyrics: "（なぁ心拍数？）" }]
+                            text: [{ lyrics: "（なぁ心拍数？）", call: true }]
                         },
                     ],
                 },
@@ -133,7 +133,7 @@ export const song088: SongLyrics = {
                         },
                         {
                             members: ["all"],
-                            text: [{ lyrics: "（なぁ進化途中？）" }]
+                            text: [{ lyrics: "（なぁ進化途中？）", call: true }]
                         },
                     ],
                 },
@@ -156,7 +156,7 @@ export const song088: SongLyrics = {
                         },
                         {
                             members: ["all"],
-                            text: [{ lyrics: "（おい！）" }]
+                            text: [{ lyrics: "（おい！）", call: true }]
                         },
                     ],
                 },
@@ -178,7 +178,7 @@ export const song088: SongLyrics = {
                         },
                         {
                             members: ["all"],
-                            text: [{ lyrics: "（接近！）" }]
+                            text: [{ lyrics: "（接近！）", call: true }]
                         },
                     ],
                 },
@@ -191,6 +191,10 @@ export const song088: SongLyrics = {
                         {
                             members: ["G"],
                             text: [{ lyrics: "（それでもYou to say）" }]
+                        },
+                        {
+                            members: [],
+                            text: [{ lyrics: "ハイハイハイ", call: true }]
                         },
                     ],
                 },
@@ -206,7 +210,7 @@ export const song088: SongLyrics = {
                         },
                         {
                             members: ["all"],
-                            text: [{ lyrics: "（Loop loop）" }]
+                            text: [{ lyrics: "（Loop loop）", call: true }]
                         },
                     ],
                 },
@@ -218,7 +222,7 @@ export const song088: SongLyrics = {
                         },
                         {
                             members: ["all"],
-                            text: [{ lyrics: "（ジョイフル）" }]
+                            text: [{ lyrics: "（ジョイフル）", call: true }]
                         },
                     ],
                 },
@@ -242,8 +246,15 @@ export const song088: SongLyrics = {
                 {
                     members: ["B"],
                     chunks: [
-                        { text: [{ lyrics: "大胆不敵なゴーサインも" }] },
-                        { text: [{ lyrics: "遠近法で見たいじゃない！" }] },
+                        { text: [
+                            { lyrics: "大胆不敵な" },
+                            { lyrics: "ゴーサイン", call: true },
+                            { lyrics: "も" }
+                        ] },
+                        { text: [
+                            { lyrics: "遠近法で" },
+                            { lyrics: "見たいじゃない！", call: true }
+                        ] },
                     ],
                 },
                 {
@@ -261,7 +272,7 @@ export const song088: SongLyrics = {
                         },
                         {
                             members: ["G"],
-                            text: [{ lyrics: "「何回目！？」" }]
+                            text: [{ lyrics: "「何回目！？」", call: true }]
                         },
                         {
                             members: ["R"],
@@ -288,7 +299,7 @@ export const song088: SongLyrics = {
                         },
                         {
                             members: ["all"],
-                            text: [{ lyrics: "時間" }]
+                            text: [{ lyrics: "時間", call: true }]
                         },
                     ],
                 },
@@ -300,7 +311,7 @@ export const song088: SongLyrics = {
                         },
                         {
                             members: ["all"],
-                            text: [{ lyrics: "永遠" }]
+                            text: [{ lyrics: "永遠", call: true }]
                         },
                     ],
                 },
@@ -323,7 +334,7 @@ export const song088: SongLyrics = {
                         },
                         {
                             members: ["all"],
-                            text: [{ lyrics: "パッと見" }]
+                            text: [{ lyrics: "パッと見", call: true }]
                         },
                     ],
                 },
@@ -335,7 +346,7 @@ export const song088: SongLyrics = {
                         },
                         {
                             members: ["all"],
-                            text: [{ lyrics: "ハートに" }]
+                            text: [{ lyrics: "ハートに", call: true }]
                         },
                     ],
                 },
@@ -351,7 +362,7 @@ export const song088: SongLyrics = {
                         },
                         {
                             members: ["all"],
-                            text: [{ lyrics: "「ピコン」" }]
+                            text: [{ lyrics: "「ピコン」", call: true }]
                         },
                         {
                             members: ["R"],
@@ -385,7 +396,7 @@ export const song088: SongLyrics = {
                         },
                         {
                             members: ["all"],
-                            text: [{ lyrics: "Wa Wa Wah" }]
+                            text: [{ lyrics: "Wa Wa Wah", call: true }]
                         },
                     ],
                 },
@@ -401,7 +412,7 @@ export const song088: SongLyrics = {
                         },
                         {
                             members: ["all"],
-                            text: [{ lyrics: "（接近！）" }]
+                            text: [{ lyrics: "（接近！）", call: true }]
                         },
                     ],
                 },
@@ -415,6 +426,10 @@ export const song088: SongLyrics = {
                             members: ["G"],
                             text: [{ lyrics: "（呼吸の時間をPlease）" }]
                         },
+                        {
+                            members: [],
+                            text: [{ lyrics: "ハイハイハイ", call: true }]
+                        },
                     ],
                 },
                 {
@@ -425,7 +440,7 @@ export const song088: SongLyrics = {
                         },
                         {
                             members: ["all"],
-                            text: [{ lyrics: "（Loop loop）" }]
+                            text: [{ lyrics: "（Loop loop）", call: true }]
                         },
                     ],
                 },
@@ -451,7 +466,7 @@ export const song088: SongLyrics = {
                         },
                         {
                             members: ["all"],
-                            text: [{ lyrics: "（Black box）" }]
+                            text: [{ lyrics: "（Black box）", call: true }]
                         },
                     ],
                 },
@@ -463,7 +478,7 @@ export const song088: SongLyrics = {
                         },
                         {
                             members: ["all"],
-                            text: [{ lyrics: "（Slap！）" }]
+                            text: [{ lyrics: "（Slap！）", call: true }]
                         },
                     ],
                 },
@@ -483,7 +498,7 @@ export const song088: SongLyrics = {
                         },
                         {
                             members: ["all"],
-                            text: [{ lyrics: "（興奮）" }]
+                            text: [{ lyrics: "（興奮）", call: true }]
                         },
                     ],
                 },
@@ -495,7 +510,7 @@ export const song088: SongLyrics = {
                         },
                         {
                             members: ["all"],
-                            text: [{ lyrics: "（覚醒）" }]
+                            text: [{ lyrics: "（覚醒）", call: true }]
                         },
                     ],
                 },
@@ -557,7 +572,7 @@ export const song088: SongLyrics = {
                         },
                         {
                             members: ["all"],
-                            text: [{ lyrics: "（接近！）" }]
+                            text: [{ lyrics: "（接近！）", call: true }]
                         },
                     ],
                 },
@@ -570,6 +585,10 @@ export const song088: SongLyrics = {
                         {
                             members: ["G"],
                             text: [{ lyrics: "（それでもYou to say）" }]
+                        },
+                        {
+                            members: [],
+                            text: [{ lyrics: "ハイハイハイ", call: true }]
                         },
                     ],
                 },
@@ -585,7 +604,7 @@ export const song088: SongLyrics = {
                         },
                         {
                             members: ["all"],
-                            text: [{ lyrics: "（Loop loop）" }]
+                            text: [{ lyrics: "（Loop loop）", call: true }]
                         },
                     ],
                 },
@@ -597,7 +616,7 @@ export const song088: SongLyrics = {
                         },
                         {
                             members: ["all"],
-                            text: [{ lyrics: "（ジョイフル）" }]
+                            text: [{ lyrics: "（ジョイフル）", call: true }]
                         },
                     ],
                 },
@@ -621,8 +640,15 @@ export const song088: SongLyrics = {
                 {
                     members: ["B"],
                     chunks: [
-                        { text: [{ lyrics: "大胆不敵なゴーサインも" }] },
-                        { text: [{ lyrics: "遠近法で見たいじゃない！" }] },
+                        { text: [
+                            { lyrics: "大胆不敵な" },
+                            { lyrics: "ゴーサイン", call: true },
+                            { lyrics: "も" }
+                        ] },
+                        { text: [
+                            { lyrics: "遠近法で" },
+                            { lyrics: "見たいじゃない！", call: true }
+                        ] },
                     ],
                 },
                 {
@@ -640,7 +666,7 @@ export const song088: SongLyrics = {
                         },
                         {
                             members: ["G"],
-                            text: [{ lyrics: "「何回目！？」" }]
+                            text: [{ lyrics: "「何回目！？」", call: true }]
                         },
                         {
                             members: ["R"],
@@ -656,7 +682,7 @@ export const song088: SongLyrics = {
                         },
                         {
                             members: ["G"],
-                            text: [{ lyrics: "「n回目！？」" }]
+                            text: [{ lyrics: "「n回目！？」", call: true }]
                         },
                         {
                             members: ["Y"],
@@ -667,7 +693,7 @@ export const song088: SongLyrics = {
                 {
                     members: ["P"],
                     chunks: [
-                        { text: [{ lyrics: "「大正解！」" }] },
+                        { text: [{ lyrics: "「大正解！」", call: true }] },
                     ],
                 },
             ],

@@ -1,5 +1,6 @@
 ---
 import LinkButton from "./LinkButton.astro";
+import FavoriteButton from "./FavoriteButton.astro";
 import type { Song } from "../data/index";
 import { cds } from "../data/cds";
 
@@ -128,6 +129,7 @@ const LINKS = ["mv", "spotify", "apple_music", "line_music"] as const;
                 <LinkButton type={link} href={song.links[link]}/>
             )}
         </div>
+        <FavoriteButton songId={song.id} bottom="8px" size="28px"/>
     </div>
     <p class="song-meta__note text-sm">{note}</p>
 </section>
@@ -149,6 +151,7 @@ const LINKS = ["mv", "spotify", "apple_music", "line_music"] as const;
     .song-meta {
         display: flex;
         flex-direction: column;
+        position: relative;
         gap: 8px;
         padding: 12px 24px;
         background-color: var(--color-bg-dark);

@@ -3040,7 +3040,7 @@ export const songsIndex: Song[] = [
         composer: ["久下真音"],
         arranger: ["久下真音"],
         tieup: [],
-        call: false,
+        call: true,
         karaoke: { joysound: true, dam: true },
         links: {
             mv: "",
