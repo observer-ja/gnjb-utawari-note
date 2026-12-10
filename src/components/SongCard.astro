@@ -1,6 +1,7 @@
 ---
 import SongCardBody from "./SongCardBody.astro";
 import FeatureBadge from "./FeatureBadge.astro";
+import FavoriteButton from "./FavoriteButton.astro";
 import type { Song } from '../data/index'
 
 interface Props {
@@ -13,17 +14,26 @@ interface Props {
 
 const { song, displayMode = 'default', liveId , cdId, historyIndex } = Astro.props
 ---
-<a class="song-card" href={`/gnjb-utawari-note/songs/${song.id}/`}>
-    <div class="song-card__header text-body">{song.title}</div>
-    <SongCardBody song={song} displayMode={displayMode} liveId={liveId} cdId={cdId} historyIndex={historyIndex} />
-    <div class="song-card__footer">
-        {song.tieup.length > 0 && <FeatureBadge type="tieup" />}
-        {song.call && <FeatureBadge type="call" />}
-        {song.links.mv && <FeatureBadge type="mv" />}
-    </div>
-</a>
+<div class="song-card-wrapper">
+    <a class="song-card" href={`/gnjb-utawari-note/songs/${song.id}/`}>
+        <div class="song-card__header text-body">{song.title}</div>
+        <SongCardBody song={song} displayMode={displayMode} liveId={liveId} cdId={cdId} historyIndex={historyIndex} />
+        <div class="song-card__footer">
+            {song.tieup.length > 0 && <FeatureBadge type="tieup" />}
+            {song.call && <FeatureBadge type="call" />}
+            {song.links.mv && <FeatureBadge type="mv" />}
+        </div>
+    </a>
+
+    <FavoriteButton isActive={false} songId={song.id} />
+</div>
 
 <style>
+
+    .song-card-wrapper {
+        position: relative;
+    }
+
     .song-card {
         text-decoration: none;
         color: inherit;
