@@ -1,10 +1,14 @@
 ---
 import DefaultIcon from '/icon-favorite.svg?raw';
 import ActiveIcon from '/icon-favorite-active.svg?raw';
+import { parse } from 'astro:schema';
 
 
 interface Props {
     songId: string;
+    bottom?: string;
+    right?: string;
+    size?: string;
 }
 
 const ICON = {
@@ -12,7 +16,7 @@ const ICON = {
     active: ActiveIcon,
 }
 
-const { songId } = Astro.props;
+const { songId, bottom = "64px", right = "4px", size = "24px" } = Astro.props;
 
 ---
 
@@ -25,11 +29,11 @@ const { songId } = Astro.props;
     </span>
 </button>
 
-<style>
+<style define:vars={{ bottom, right, size }}>
     .favorite-button {
         position: absolute;
-        bottom: 64px;
-        right: 4px;
+        bottom: var(--bottom);
+        right: var(--right);
         background-color: transparent;
         border: none;
         cursor: pointer;
@@ -40,8 +44,8 @@ const { songId } = Astro.props;
         display: block;
         align-items: center;
         justify-content: center;
-        width: 24px;
-        height: 24px;
+        width: var(--size);
+        height: var(--size);
     }
 
     .favorite-button-icon :global(svg) {
