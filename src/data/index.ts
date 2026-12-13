@@ -1086,7 +1086,8 @@ export const songsIndex: Song[] = [
             line_music: "https://music.line.me/webapp/track/mt0000000014c3c588",
         },
         live_history: [
-            { live_id: "live2026_09", position: 4, perf: null, note: [""] },
+            { live_id: "live2026_09", position: 4, perf: 1, note: ["日替わり曲"] },
+
             { live_id: "live2024_06", position: 6, perf: null, note: [""] },
 
             { live_id: "live2023_16", position: 8, perf: 3, note: ["日替わり曲"] },
@@ -2430,9 +2431,11 @@ export const songsIndex: Song[] = [
             line_music: "https://music.line.me/webapp/track/mt00000000207f5eec",
         },
         live_history: [
+            { live_id: "live2026_09", position: 4, perf: 2, note: ["日替わり曲"] },
             { live_id: "live2026_07", position: 2, perf: null, note: ["田中雅功、TETTAによる披露", "4公演目"] },
             { live_id: "live2026_06", position: 8, perf: null, note: [""] },
             { live_id: "live2026_04", position: 6, perf: null, note: [""] },
+
             { live_id: "live2025_02", position: 13, perf: 1, note: ["日替わり曲"] },
 
             { live_id: "live2024_09", position: 5, perf: null, note: [""] },
