@@ -544,6 +544,7 @@ export const songsIndex: Song[] = [
             line_music: "https://music.line.me/webapp/track/mt0000000010699a9e",
         },
         live_history: [
+            { live_id: "live2026_09", position: 8, perf: null, note: [""] },
             { live_id: "live2025_02", position: 13, perf: 2, note: ["日替わり曲"] },
 
             { live_id: "live2024_03", position: 4, perf: null, note: [""] },
@@ -788,6 +789,7 @@ export const songsIndex: Song[] = [
             line_music: "https://music.line.me/webapp/track/mt00000000123b011f",
         },
         live_history: [
+            { live_id: "live2026_09", position: 11, perf: null, note: [""] },
             { live_id: "live2026_01", position: 14, perf: null, note: [""] },
 
             { live_id: "live2024_09", position: 1, perf: null, note: [""] },
@@ -977,6 +979,7 @@ export const songsIndex: Song[] = [
             line_music: "https://music.line.me/webapp/track/mt00000000141d0ede",
         },
         live_history: [
+            { live_id: "live2026_09", position: 16, perf: null, note: [""] },
             { live_id: "live2024_06", position: 2, perf: null, note: [""] },
 
             { live_id: "live2023_10", position: 7, perf: null, note: [""] },
@@ -1083,6 +1086,8 @@ export const songsIndex: Song[] = [
             line_music: "https://music.line.me/webapp/track/mt0000000014c3c588",
         },
         live_history: [
+            { live_id: "live2026_09", position: 4, perf: 1, note: ["日替わり曲"] },
+
             { live_id: "live2024_06", position: 6, perf: null, note: [""] },
 
             { live_id: "live2023_16", position: 8, perf: 3, note: ["日替わり曲"] },
@@ -1184,6 +1189,8 @@ export const songsIndex: Song[] = [
             line_music: "https://music.line.me/webapp/track/mt00000000150e3dae",
         },
         live_history: [
+            { live_id: "live2026_09", position: 5, perf: null, note: [""] },
+
             { live_id: "live2025_08", position: 5, perf: null, note: [""] },
             { live_id: "live2025_03", position: 4, perf: null, note: [""] },
 
@@ -1679,6 +1686,8 @@ export const songsIndex: Song[] = [
             line_music: "https://music.line.me/webapp/track/mt0000000018f8eb11",
         },
         live_history: [
+            { live_id: "live2026_09", position: 10, perf: null, note: [""] },
+
             { live_id: "live2024_09", position: 8, perf: null, note: ["大倉、武藤、吉澤のみ"] },
             { live_id: "live2024_08", position: 8, perf: null, note: ["大倉、武藤、吉澤のみ"] },
 
@@ -1737,6 +1746,8 @@ export const songsIndex: Song[] = [
             line_music: "https://music.line.me/webapp/track/mt0000000018f8eb17",
         },
         live_history: [
+            { live_id: "live2026_09", position: 12, perf: null, note: [""] },
+
             { live_id: "live2024_06", position: 17, perf: null, note: [""] },
 
             { live_id: "live2023_09", position: 19, perf: null, note: [""] },
@@ -1762,6 +1773,8 @@ export const songsIndex: Song[] = [
             line_music: "https://music.line.me/webapp/track/mt0000000019c894d4",
         },
         live_history: [
+            { live_id: "live2026_09", position: 2, perf: null, note: [""] },
+
             { live_id: "live2025_02", position: 3, perf: null, note: [""] },
 
             { live_id: "live2023_14", position: 15, perf: null, note: [""] },
@@ -2090,6 +2103,7 @@ export const songsIndex: Song[] = [
             line_music: "https://music.line.me/webapp/track/mt000000001db66694",
         },
         live_history: [
+            { live_id: "live2026_09", position: 7, perf: null, note: [""] },
             { live_id: "live2026_04", position: 5, perf: null, note: [""] },
 
             { live_id: "live2025_03", position: 13, perf: null, note: [""] },
@@ -2382,6 +2396,7 @@ export const songsIndex: Song[] = [
             line_music: "https://music.line.me/webapp/track/mt00000000207f5eeb",
         },
         live_history: [
+            { live_id: "live2026_09", position: 13, perf: null, note: [""] },
             { live_id: "live2026_06", position: 10, perf: null, note: [""] },
             { live_id: "live2026_05", position: 10, perf: null, note: [""] },
             { live_id: "live2026_03", position: 23, perf: null, note: [""] },
@@ -2416,9 +2431,11 @@ export const songsIndex: Song[] = [
             line_music: "https://music.line.me/webapp/track/mt00000000207f5eec",
         },
         live_history: [
+            { live_id: "live2026_09", position: 4, perf: 2, note: ["日替わり曲"] },
             { live_id: "live2026_07", position: 2, perf: null, note: ["田中雅功、TETTAによる披露", "4公演目"] },
             { live_id: "live2026_06", position: 8, perf: null, note: [""] },
             { live_id: "live2026_04", position: 6, perf: null, note: [""] },
+
             { live_id: "live2025_02", position: 13, perf: 1, note: ["日替わり曲"] },
 
             { live_id: "live2024_09", position: 5, perf: null, note: [""] },
@@ -2523,6 +2540,7 @@ export const songsIndex: Song[] = [
             line_music: "https://music.line.me/webapp/track/mt0000000021cfc547",
         },
         live_history: [
+            { live_id: "live2026_09", position: 14, perf: null, note: [""] },
             { live_id: "live2026_08", position: 8, perf: null, note: [""] },
             { live_id: "live2026_07", position: 4, perf: 4, note: ["日替わり曲"] },
             { live_id: "live2026_06", position: 4, perf: null, note: [""] },
@@ -2783,6 +2801,7 @@ export const songsIndex: Song[] = [
             line_music: "https://music.line.me/webapp/track/mt0000000023badd9c",
         },
         live_history: [
+            { live_id: "live2026_09", position: 17, perf: null, note: ["アンコール"] },
             { live_id: "live2026_04", position: 8, perf: null, note: ["アンコール"] },
 
             { live_id: "live2025_10", position: 17, perf: null, note: ["初披露", "アンコール"] },
@@ -2858,6 +2877,7 @@ export const songsIndex: Song[] = [
             line_music: "https://music.line.me/webapp/track/mt0000000024e4fc27",
         },
         live_history: [
+            { live_id: "live2026_09", position: 15, perf: null, note: [""] },
             { live_id: "live2026_08", position: 9, perf: null, note: [""] },
             { live_id: "live2026_07", position: 3, perf: null, note: [""] },
             { live_id: "live2026_06", position: 5, perf: null, note: [""] },
@@ -2983,6 +3003,7 @@ export const songsIndex: Song[] = [
             line_music: "https://music.line.me/webapp/track/mt00000000278e6e74",
         },
         live_history: [
+            { live_id: "live2026_09", position: 3, perf: null, note: [""] },
             { live_id: "live2026_08", position: 5, perf: null, note: ["初披露"] },
         ],
     },
@@ -3005,6 +3026,7 @@ export const songsIndex: Song[] = [
             line_music: "https://music.line.me/webapp/track/mt0000000027b80d51",
         },
         live_history: [
+            { live_id: "live2026_09", position: 1, perf: null, note: [""] },
             { live_id: "live2026_08", position: 1, perf: null, note: ["初披露"] },
         ],
     },
@@ -3027,6 +3049,7 @@ export const songsIndex: Song[] = [
             line_music: "https://music.line.me/webapp/track/mt0000000027b80d52",
         },
         live_history: [
+            { live_id: "live2026_09", position: 6, perf: null, note: [""] },
             { live_id: "live2026_08", position: 6, perf: null, note: ["初披露"] },
         ],
     },
@@ -3048,7 +3071,9 @@ export const songsIndex: Song[] = [
             apple_music: "https://music.apple.com/jp/song/%E7%88%9B%E7%88%9Blove/6819964892",
             line_music: "https://music.line.me/webapp/track/mt0000000027b80d53",
         },
-        live_history: [],
+        live_history: [
+            { live_id: "live2026_09", position: 18, perf: null, note: ["初披露", "アンコール"] },
+        ],
     },
 
     /* ひな形
