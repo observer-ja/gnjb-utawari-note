@@ -6,6 +6,16 @@ export interface NewsItemType {
 
 export const newsData: NewsItemType[] = [
     {
+        date: "2026.12.14" ,
+        text: "「GNJB FC Limited Tour Laboratory - Ne」に関する内容を更新いたしました。",
+        slug: "2026-12-14-new-live"
+    },
+    {
+        date: "2026.12.14" ,
+        text: "一部楽曲の歌割りの修正を行いました。",
+        slug: "2026-12-14-lyrics-fix"
+    },
+    {
         date: "2026.12.10" ,
         text: "「爛爛LOVE」のコール情報を更新しました。",
         slug: "2026-12-10-call-update"
