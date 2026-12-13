@@ -173,7 +173,7 @@ export const song088: SongLyrics = {
                 {
                     chunks: [
                         {
-                            members: ["R"],
+                            members: ["Y", "R"],
                             text: [{ lyrics: "カラカラカラッとしてる君、急接近" }]
                         },
                         {
@@ -201,11 +201,11 @@ export const song088: SongLyrics = {
                 {
                     chunks: [
                         {
-                            members: ["R"],
+                            members: ["Y", "R"],
                             text: [{ lyrics: "もうアイノーユーノー足りんの" }]
                         },
                         {
-                            members: ["R"],
+                            members: ["Y", "R"],
                             text: [{ lyrics: "君のせいで壊れた" }]
                         },
                         {
@@ -407,7 +407,7 @@ export const song088: SongLyrics = {
                 {
                     chunks: [
                         {
-                            members: ["W"],
+                            members: ["W", "S"],
                             text: [{ lyrics: "カラカラカラッとしてるけど最接近" }]
                         },
                         {
@@ -435,7 +435,7 @@ export const song088: SongLyrics = {
                 {
                     chunks: [
                         {
-                            members: ["W"],
+                            members: ["W", "S"],
                             text: [{ lyrics: "期待と不安の重ね合わせでOh my love" }]
                         },
                         {
@@ -567,7 +567,7 @@ export const song088: SongLyrics = {
                 {
                     chunks: [
                         {
-                            members: ["R"],
+                            members: ["Y", "R"],
                             text: [{ lyrics: "カラカラカラッとしてる君、急接近" }]
                         },
                         {
@@ -595,11 +595,11 @@ export const song088: SongLyrics = {
                 {
                     chunks: [
                         {
-                            members: ["R"],
+                            members: ["Y", "R"],
                             text: [{ lyrics: "もうアイノーユーノー足りんの" }]
                         },
                         {
-                            members: ["R"],
+                            members: ["Y", "R"],
                             text: [{ lyrics: "君のせいで壊れた" }]
                         },
                         {
