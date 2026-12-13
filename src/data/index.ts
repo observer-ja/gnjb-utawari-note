@@ -1762,6 +1762,7 @@ export const songsIndex: Song[] = [
             line_music: "https://music.line.me/webapp/track/mt0000000019c894d4",
         },
         live_history: [
+            { live_id: "live2026_09", position: 2, perf: null, note: [""] },
             { live_id: "live2025_02", position: 3, perf: null, note: [""] },
 
             { live_id: "live2023_14", position: 15, perf: null, note: [""] },
@@ -2983,6 +2984,7 @@ export const songsIndex: Song[] = [
             line_music: "https://music.line.me/webapp/track/mt00000000278e6e74",
         },
         live_history: [
+            { live_id: "live2026_09", position: 3, perf: null, note: [""] },
             { live_id: "live2026_08", position: 5, perf: null, note: ["初披露"] },
         ],
     },
@@ -3005,6 +3007,7 @@ export const songsIndex: Song[] = [
             line_music: "https://music.line.me/webapp/track/mt0000000027b80d51",
         },
         live_history: [
+            { live_id: "live2026_09", position: 1, perf: null, note: [""] },
             { live_id: "live2026_08", position: 1, perf: null, note: ["初披露"] },
         ],
     },
