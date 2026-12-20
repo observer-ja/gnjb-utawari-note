@@ -39,7 +39,7 @@ export const song007: SongLyrics = {
                         },
                         {
                             members: ["Y", "B", "R", "P"],
-                            text: [{ lyrics: "I luv uのU-U-U-U" }],
+                            text: [{ lyrics: "I need youのJu-Ju-Ju-Ju" }],
                         },
                     ],
                 },
@@ -278,7 +278,7 @@ export const song007: SongLyrics = {
                         },
                         {
                             members: ["Y", "B", "R", "P"],
-                            text: [{ lyrics: "I luv uのU-U-U-U" }],
+                            text: [{ lyrics: "I need youのJu-Ju-Ju-Ju" }],
                         },
                     ],
                 },
@@ -625,7 +625,7 @@ export const song007: SongLyrics = {
                         },
                         {
                             members: ["Y", "B", "R", "P"],
-                            text: [{ lyrics: "I luv uのU-U-U-U" }],
+                            text: [{ lyrics: "I need youのJu-Ju-Ju-Ju" }],
                         },
                     ],
                 },

@@ -194,6 +194,12 @@ export const song002: SongLyrics = {
                     ],
                 },
                 {
+                    members: ["Y"],
+                    chunks: [
+                        { text: [{ lyrics: "偽物の感性なんて枯らせ" }] },
+                    ],
+                },
+                {
                     chunks: [
                         {
                             members: ["P"],

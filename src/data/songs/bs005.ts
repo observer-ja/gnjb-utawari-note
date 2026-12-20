@@ -195,6 +195,7 @@ export const bs005: SongLyrics = {
                 {
                     members: ["P"],
                     chunks: [
+                        { text: [{ lyrics: "自分の顔は自分で見れない" }] },
                         { text: [{ lyrics: "自分の背中も自分で見れない" }] },
                         { text: [{ lyrics: "自分の声も自分に聴こえない" }] },
                     ],

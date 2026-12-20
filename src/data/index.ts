@@ -1678,7 +1678,7 @@ export const songsIndex: Song[] = [
         arranger: ["久下真音"],
         tieup: [],
         call: false,
-        karaoke: { joysound: false, dam: false },
+        karaoke: { joysound: true, dam: false },
         links: {
             mv: null,
             spotify: "https://open.spotify.com/track/2Q6XcF8o5eUvEIA1vR8YB1",
@@ -1854,7 +1854,7 @@ export const songsIndex: Song[] = [
         arranger: ["久下真音"],
         tieup: [],
         call: false,
-        karaoke: { joysound: false, dam: false },
+        karaoke: { joysound: true, dam: false },
         links: {
             mv: null,
             spotify: "https://open.spotify.com/track/1n19BYXjlCyNFhqoBRrMkc",
@@ -1916,7 +1916,7 @@ export const songsIndex: Song[] = [
         arranger: ["久下真音"],
         tieup: [],
         call: true,
-        karaoke: { joysound: false, dam: false },
+        karaoke: { joysound: true, dam: false },
         links: {
             mv: "https://www.youtube.com/watch?v=NHSHisdfwfw",
             spotify: "https://open.spotify.com/track/5yK3dAppqCQYsx7X5h7qoq",
@@ -1950,7 +1950,7 @@ export const songsIndex: Song[] = [
         arranger: ["加藤祐平"],
         tieup: [],
         call: false,
-        karaoke: { joysound: false, dam: false },
+        karaoke: { joysound: true, dam: false },
         links: {
             mv: null,
             spotify: "https://open.spotify.com/track/4uXqD7ooukoGrkx5NhwRAl",
