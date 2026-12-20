@@ -153,6 +153,23 @@ export const bs002: SongLyrics = {
             ],
         },
         {
+            members: ["R"],
+            rows: [
+                {
+                    chunks: [
+                        { text: [{ lyrics: "リクツなんてどこかに捨てて" }] },
+                        { text: [{ lyrics: "ヒビくフィーリングこの耳にただ" }] },
+                    ]
+                },
+                {
+                    chunks: [
+                        { text: [{ lyrics: "感じるほどハマッちゃう" }] },
+                        { text: [{ lyrics: "お願い誰かStop me！" }] },
+                    ]
+                },
+            ],
+        },
+        {
             members: [],
             rows: [
                 {
