@@ -1918,7 +1918,7 @@ export const songsIndex: Song[] = [
         call: true,
         karaoke: { joysound: true, dam: false },
         links: {
-            mv: "https://www.youtube.com/watch?v=NHSHisdfwfw",
+            mv: null,
             spotify: "https://open.spotify.com/track/5yK3dAppqCQYsx7X5h7qoq",
             apple_music: "https://music.apple.com/jp/song/god-%E9%87%88%E8%BF%A6%E3%81%ABhip-hop/1687442143",
             line_music: "https://music.line.me/webapp/track/mt000000001abab0d8",
@@ -2006,7 +2006,7 @@ export const songsIndex: Song[] = [
         call: false,
         karaoke: { joysound: true, dam: true },
         links: {
-            mv: null,
+            mv: "https://www.youtube.com/watch?v=NHSHisdfwfw",
             spotify: "https://open.spotify.com/track/01tA7BkMevxSIlWSbJSCPq",
             apple_music: "https://music.apple.com/jp/song/%E8%9D%8B%E7%87%AD/1700211716",
             line_music: "https://music.line.me/webapp/track/mt000000001b82f72d",
